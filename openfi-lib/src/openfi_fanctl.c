@@ -194,7 +194,6 @@ apply:
 	return target;
 
 force:
-	/* 静默/紧急这类切换必须立刻生效,不受迟滞限制 */
 	curve_hyst_applied(&st->hyst, target, now_ms);
 	st->last_applied = target;
 	st->last_reason = reason;
